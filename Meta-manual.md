@@ -12,7 +12,7 @@ The [manual](https://paladin-t.github.io/b8/docs/manual) is the overall technica
 			* [Exporter and importer](https://paladin-t.github.io/b8/docs/manual#exporter-and-importer)
 			* [Disks](https://paladin-t.github.io/b8/docs/manual#disks)
 			* [Recording GIF](https://paladin-t.github.io/b8/docs/manual#recording-gif)
-* Part II. Syntax _About how the language is, recommended to read through quickly while first using. Do not need to remember all of them, you'll be familiar with it after using it for sometime._
+* Part II. Syntax _About how the language is, recommended to read through quickly while first using. Do not need to remember all of them, you'll be familiar with it after using it for a while._
 	* [Basic principles](https://paladin-t.github.io/b8/docs/manual#basic-principles)
 		* [Variable and data types](https://paladin-t.github.io/b8/docs/manual#variable-and-data-types) _Read this before writing code._
 			* [Number](https://paladin-t.github.io/b8/docs/manual#number)
@@ -27,24 +27,24 @@ The [manual](https://paladin-t.github.io/b8/docs/manual) is the overall technica
 		* [Looping](https://paladin-t.github.io/b8/docs/manual#looping)
 		* [Jumping](https://paladin-t.github.io/b8/docs/manual#jumping)
 	* [Advanced syntax](https://paladin-t.github.io/b8/docs/manual#advanced-syntax)
-		* [Collections](https://paladin-t.github.io/b8/docs/manual#collections) _Collections including `list` and `dict`, which can store most data types in BASIC8._
+		* [Collections](https://paladin-t.github.io/b8/docs/manual#collections) _Including `list` and `dict`, which can store most data types in BASIC8._
 			* [Iterators](https://paladin-t.github.io/b8/docs/manual#iterators)
-		* [Sub routine](https://paladin-t.github.io/b8/docs/manual#sub-routine) _Although it's possible to write plain code, "sub routne" (a.k.a. "function") always helps to sort out parts in longer programs._
+		* [Sub routine](https://paladin-t.github.io/b8/docs/manual#sub-routine) _A.k.a. "function", always helps to sort out parts in longer programs, although it's possible to write plain code._
 			* [Variadic](https://paladin-t.github.io/b8/docs/manual#variadic)
 		* [Lambda](https://paladin-t.github.io/b8/docs/manual#lambda) _Not required to make something. Ignore this if you are new to programming, and couldn't understand it well for the moment. But it's a common to see concept in modern programming._
 		* [Class](https://paladin-t.github.io/b8/docs/manual#class) _Not required to make something. Ignore this if you are new to programming, and couldn't understand it well for the moment._
 		* [Typing](https://paladin-t.github.io/b8/docs/manual#typing) _Variables don't have type, but values do in BASIC8._
-		* [Importing another file](https://paladin-t.github.io/b8/docs/manual#importing-another-file) _This won't be difficult to understand._
+		* [Importing another file](https://paladin-t.github.io/b8/docs/manual#importing-another-file) _Won't be difficult to understand, helps to separate your program into files._
 		* [Coroutine](https://paladin-t.github.io/b8/docs/manual#coroutine) _Not required to make something. Ignore this if you are new to programming, and couldn't understand it well for the moment. But it's a powerful weapon._
-		* [Automatic memory management](https://paladin-t.github.io/b8/docs/manual#automatic-memory-management) _Remember to set unused variables to `nil`, if it's holding referenced data types (eg. `sprite`, `map`, most data types in the "Libraries" section, etc)._
+		* [Automatic memory management](https://paladin-t.github.io/b8/docs/manual#automatic-memory-management) _Consider to set unused variables to `nil`, if it's holding referenced data types (eg. `sprite`, `map`, most data types in the "Libraries" section, etc)._
 	* [Generic functions](https://paladin-t.github.io/b8/docs/manual#generic-functions) _Remember `PRINT` for debugging, click `Window`, `Output` to see its output._
 * Part III. Game driver _How to make your program interactive and, how a user of your program interacts with it. The minimum knowledge to make something playable._
 	* [Graphics](https://paladin-t.github.io/b8/docs/manual#graphics) _How to make something visible._
 		* [Primitives](https://paladin-t.github.io/b8/docs/manual#primitives)
 		* [Sprite](https://paladin-t.github.io/b8/docs/manual#sprite) _With multiple frames. Often used for characters, enemies, maybe some effects, etc._
 		* [Map](https://paladin-t.github.io/b8/docs/manual#map) _With up to 4 layers. Often used for backgrounds, foregrounds, maybe lookup tables, etc._
-		* [Quantized](https://paladin-t.github.io/b8/docs/manual#quantized) _Single frame image, palette indexed. Often used for static backgrounds, etc. Can be imported from `bmp`, `png`, etc. in the editor_
-	* [Input](https://paladin-t.github.io/b8/docs/manual#input) _How to take user input._
+		* [Quantized](https://paladin-t.github.io/b8/docs/manual#quantized) _Image with single frame, palette indexed. Often used for static backgrounds, etc. Can be imported from `bmp`, `png`, etc. in the editor_
+	* [Input](https://paladin-t.github.io/b8/docs/manual#input) _How to acquire user input from devices._
 		* [Mouse and touch](https://paladin-t.github.io/b8/docs/manual#mouse-and-touch)
 		* [Gamepad](https://paladin-t.github.io/b8/docs/manual#gamepad)
 		* [Keyboard](https://paladin-t.github.io/b8/docs/manual#keyboard)
