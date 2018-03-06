@@ -2,6 +2,7 @@
 	* [Homepage](https://paladin-t.github.io/b8/)
 	* [Steam](http://store.steampowered.com/app/767240/)
 	* [Community](http://steamcommunity.com/app/767240/discussions/)
+	* [Devlog](http://steamcommunity.com/app/767240/discussions/9/)
 * Guides
 	* TODO
 * References
