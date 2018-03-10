@@ -4,10 +4,11 @@
 	* [Community](http://steamcommunity.com/app/767240/discussions/)
 	* [Devlog](http://steamcommunity.com/app/767240/discussions/9/)
 * Guides
+	* [Understanding Main Loop and Driver](http://steamcommunity.com/sharedfiles/filedetails/?id=1326362356)
 	* TODO
 * References
 	* [Manual](https://paladin-t.github.io/b8/docs/manual)
-		* [Meta manual](Meta-manual)
+		* [Meta Manual](Meta-manual)
 	* [Workshop](https://paladin-t.github.io/b8/docs/workshop)
 * Built-in examples
 	* [Cosmos Saga](https://paladin-t.github.io/b8/examples/Cosmos%20Saga/)
