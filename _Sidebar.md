@@ -5,6 +5,7 @@
 	* [Devlog](http://steamcommunity.com/app/767240/discussions/9/)
 * Guides
 	* [Understanding Main Loop and Driver](http://steamcommunity.com/sharedfiles/filedetails/?id=1326362356)
+	* [Understanding Sprite](http://steamcommunity.com/sharedfiles/filedetails/?id=1335977465)
 	* [Making Standalone Player as Executable Binary](http://steamcommunity.com/sharedfiles/filedetails/?id=1328785409)
 	* TODO
 * References
