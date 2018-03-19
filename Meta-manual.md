@@ -76,6 +76,7 @@ The [manual](https://paladin-t.github.io/b8/docs/manual) is the overall technica
 		* [JSON](https://paladin-t.github.io/b8/docs/manual#json) _Who needs XML?_
 		* [Math](https://paladin-t.github.io/b8/docs/manual#math) _Few more functions._
 			* [Vector and matrix](https://paladin-t.github.io/b8/docs/manual#vector-and-matrix) _Value typed rather than referenced typed. You don't need to invent it again._
+		* [Network](https://paladin-t.github.io/b8/docs/manual#network) _Either as server or client, via TCP or UDP._
 		* [System](https://paladin-t.github.io/b8/docs/manual#system) _Some platform dependent._
 		* [Text](https://paladin-t.github.io/b8/docs/manual#text) _More useful string functions._
 		* [Web](https://paladin-t.github.io/b8/docs/manual#web) _Yes._
