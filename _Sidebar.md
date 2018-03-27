@@ -4,11 +4,11 @@
 	* [Community](http://steamcommunity.com/app/767240/discussions/)
 	* [Devlog](http://steamcommunity.com/app/767240/discussions/9/)
 * Guides
-	* [Understanding Main Loop and Driver](http://steamcommunity.com/sharedfiles/filedetails/?id=1326362356)
+	* [Understanding Main Loop And Driver](http://steamcommunity.com/sharedfiles/filedetails/?id=1326362356)
 	* [Understanding Sprite](http://steamcommunity.com/sharedfiles/filedetails/?id=1335977465)
+	* [Understanding Persistence](http://steamcommunity.com/sharedfiles/filedetails/?id=1343431599)
 	* [Using JSON](http://steamcommunity.com/sharedfiles/filedetails/?id=1339098785)
 	* [Making Standalone Player as Executable Binary](http://steamcommunity.com/sharedfiles/filedetails/?id=1328785409)
-	* TODO
 * References
 	* [Manual](https://paladin-t.github.io/b8/docs/manual)
 		* [Meta Manual](Meta-manual)
