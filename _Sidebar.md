@@ -7,6 +7,7 @@
 	* [Understanding Main Loop And Driver](http://steamcommunity.com/sharedfiles/filedetails/?id=1326362356)
 	* [Understanding Sprite](http://steamcommunity.com/sharedfiles/filedetails/?id=1335977465)
 	* [Understanding Persistence](http://steamcommunity.com/sharedfiles/filedetails/?id=1343431599)
+	* [Understanding Assets](http://steamcommunity.com/sharedfiles/filedetails/?id=1343513537)
 	* [Using JSON](http://steamcommunity.com/sharedfiles/filedetails/?id=1339098785)
 	* [Making Standalone Player as Executable Binary](http://steamcommunity.com/sharedfiles/filedetails/?id=1328785409)
 * References
