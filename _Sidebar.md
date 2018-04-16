@@ -3,6 +3,7 @@
 	* [Steam](http://store.steampowered.com/app/767240/)
 	* [Community](http://steamcommunity.com/app/767240/discussions/)
 	* [Devlog](http://steamcommunity.com/app/767240/discussions/9/)
+	* [Plugins](https://github.com/paladin-t/b8.plugins)
 * Guides
 	* [Understanding Main Loop And Driver](http://steamcommunity.com/sharedfiles/filedetails/?id=1326362356)
 	* [Understanding Sprite](http://steamcommunity.com/sharedfiles/filedetails/?id=1335977465)
