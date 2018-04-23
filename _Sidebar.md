@@ -17,6 +17,7 @@
 	* [Manual](https://paladin-t.github.io/b8/docs/manual)
 		* [Meta Manual](Meta-manual)
 	* [Workshop](https://paladin-t.github.io/b8/docs/workshop)
+	* [Language differences](Language-differences)
 * Built-in examples
 	* [Cosmos Saga](https://paladin-t.github.io/b8/examples/Cosmos%20Saga/)
 	* [Infinity Fighter](https://paladin-t.github.io/b8/examples/Infinity%20Fighter/)
