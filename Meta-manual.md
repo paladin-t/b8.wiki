@@ -64,7 +64,8 @@ The [manual](https://paladin-t.github.io/b8/docs/manual) is the overall technica
 		* [String functions](https://paladin-t.github.io/b8/docs/manual#string-functions) _Basic BASIC string functions. See "Text" in the "Libraries" for advanced ones._
 		* [Data transfer and persistence](https://paladin-t.github.io/b8/docs/manual#data-transfer-and-persistence) _`DATA`, `READ` and `RESTORE` are supported. Notice `PERSIST`, which is easy to save/load game progress within one or two lines of code._
 	* [Libraries](https://paladin-t.github.io/b8/docs/manual#libraries) _Which makes BASIC8 more than only about gaming._
-		* [Algorithm](https://paladin-t.github.io/b8/docs/manual#algorithm) _Built-in `A-star` pathfinding._
+		* [Algorithm](https://paladin-t.github.io/b8/docs/manual#algorithm) _Built-in algorithms._
+			* [Pathfinding](https://paladin-t.github.io/b8/docs/manual#pathfinding) _An `A-star` algorithm._
 		* [Archive](https://paladin-t.github.io/b8/docs/manual#archive) _To zip/unzip._
 		* [Bytes](https://paladin-t.github.io/b8/docs/manual#bytes) _Binary buffer._
 		* [Database](https://paladin-t.github.io/b8/docs/manual#database) _SQL._
