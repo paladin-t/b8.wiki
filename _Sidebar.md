@@ -12,6 +12,7 @@
 	* [Using JSON](http://steamcommunity.com/sharedfiles/filedetails/?id=1339098785)
 	* [Bringing Your Own Tools](http://steamcommunity.com/sharedfiles/filedetails/?id=1350153766)
 	* [Making Standalone Player as Executable Binary](http://steamcommunity.com/sharedfiles/filedetails/?id=1328785409)
+	* [Making Standalone Player as Web Page](http://steamcommunity.com/sharedfiles/filedetails/?id=1391950196)
 	* [Making Sound Effect](http://steamcommunity.com/sharedfiles/filedetails/?id=1352904074)
 * References
 	* [Manual](https://paladin-t.github.io/b8/docs/manual)
