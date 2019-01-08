@@ -51,14 +51,7 @@ The [manual](https://paladin-t.github.io/b8/docs/manual) is the overall technica
 	* [Audio](https://paladin-t.github.io/b8/docs/manual#audio) _How to make some sound._
 		* [Music](https://paladin-t.github.io/b8/docs/manual#music)
 		* [Sound effects](https://paladin-t.github.io/b8/docs/manual#sound-effects)
-* Part IV. Editors _How you interact with the built-in editors. Only read this once you need to, or ignore it._
-	* [Editors](https://paladin-t.github.io/b8/docs/manual#editors)
-		* [Code](https://paladin-t.github.io/b8/docs/manual#code)
-		* [Sprite asset](https://paladin-t.github.io/b8/docs/manual#sprite-asset)
-		* [Map asset](https://paladin-t.github.io/b8/docs/manual#map-asset)
-			* [Tiles asset](https://paladin-t.github.io/b8/docs/manual#tiles-asset)
-		* [Quantized asset](https://paladin-t.github.io/b8/docs/manual#quantized-asset)
-* Part V. Functions _Utilities, do not need to remember them. Pick up proper ones if anything can't be solved with the language itself or game driver._
+* Part IV. Functions _Utilities, do not need to remember them. Pick up proper ones if anything can't be solved with the language itself or game driver._
 	* [Basic functions](https://paladin-t.github.io/b8/docs/manual#basic-functions)
 		* [Math functions](https://paladin-t.github.io/b8/docs/manual#math-functions) _How to trim a `real` number to `int`, trigonometric functions, etc._
 		* [String functions](https://paladin-t.github.io/b8/docs/manual#string-functions) _Basic BASIC string functions. See "Text" in the "Libraries" for advanced ones._
@@ -81,6 +74,13 @@ The [manual](https://paladin-t.github.io/b8/docs/manual) is the overall technica
 		* [System](https://paladin-t.github.io/b8/docs/manual#system) _Some platform dependent._
 		* [Text](https://paladin-t.github.io/b8/docs/manual#text) _More useful string functions._
 		* [Web](https://paladin-t.github.io/b8/docs/manual#web) _Yes._
+* Part V. Editors _How you interact with the built-in editors. Only read this once you need to, otherwise ignore it._
+	* [Editors](https://paladin-t.github.io/b8/docs/manual#editors)
+		* [Code](https://paladin-t.github.io/b8/docs/manual#code)
+		* [Sprite asset](https://paladin-t.github.io/b8/docs/manual#sprite-asset)
+		* [Map asset](https://paladin-t.github.io/b8/docs/manual#map-asset)
+			* [Tiles asset](https://paladin-t.github.io/b8/docs/manual#tiles-asset)
+		* [Quantized asset](https://paladin-t.github.io/b8/docs/manual#quantized-asset)
 * Part VI. Appendix _We often ignore this part of a manual, but notice not to use the "Reserved words"._
 	* [Built-in sound fonts](https://paladin-t.github.io/b8/docs/manual#built-in-sound-fonts)
 	* [Reserved words](https://paladin-t.github.io/b8/docs/manual#reserved-words)
