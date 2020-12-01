@@ -2,7 +2,6 @@
 	* [Homepage](https://paladin-t.github.io/b8/)
 	* [Steam](https://store.steampowered.com/app/767240/)
 	* [Community](https://steamcommunity.com/app/767240/discussions/)
-	* [Devlog](https://steamcommunity.com/app/767240/discussions/9/)
 	* [Plugins](https://github.com/paladin-t/b8.plugins)
 * Guides
 	* [Understanding Main Loop And Driver](https://steamcommunity.com/sharedfiles/filedetails/?id=1326362356)
@@ -17,6 +16,7 @@
 	* [Making Sound Effect](https://steamcommunity.com/sharedfiles/filedetails/?id=1352904074)
 * References
 	* [Manual](https://paladin-t.github.io/b8/docs/manual)
+		* [Cheatsheet](Cheatsheet)
 		* [Meta Manual](Meta-manual)
 	* [Workshop](https://paladin-t.github.io/b8/docs/workshop)
 	* [Language differences](Language-differences)
